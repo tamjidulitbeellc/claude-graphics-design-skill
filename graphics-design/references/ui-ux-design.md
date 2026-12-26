@@ -37,17 +37,52 @@ Jakob Nielsen's heuristics (1994, still the most widely used framework):
 | **Doherty Threshold** | Productivity rises when system response is under ~400 ms | Provide immediate feedback (optimistic UI, skeletons, micro-animations) even if the full result takes longer. |
 | **Aesthetic-Usability Effect** | Attractive interfaces are perceived as more usable | Visual polish supports trust and perceived quality, but never at the expense of function. |
 
-## Gestalt Principles (Visual Grouping)
+## Gestalt Principles in UI
 
-How the brain organizes visual elements:
+The mind groups visual elements into wholes before reading content. Interfaces that work with these instincts feel intuitive; those that fight them require extra labels and borders.
 
-- **Proximity**: Elements close together are seen as related. Keep labels near fields; use tighter spacing inside groups than between groups.
-- **Similarity**: Shared color, shape, size, or style implies relatedness. Consistent button styles, icon sets, and type hierarchy.
-- **Common Region**: Elements inside a boundary (card, container, background) are perceived as a group.
-- **Continuity**: Eyes follow lines, curves, and aligned edges. Align elements and use clear visual flow.
-- **Closure**: The mind completes incomplete shapes. Useful for icons and subtle illustrations, but avoid ambiguity in functional UI.
-- **Figure-Ground**: Clear distinction between foreground (content/controls) and background.
-- **Connectedness**: Lines or visual links join elements even when distant (process steps, related data points).
+### Core Principles for Interface Design
+
+| Principle | What it says | UI Application | Common Failure |
+|-----------|--------------|----------------|----------------|
+| **Proximity** | Close elements group | Label sits closer to its field than to the next field. Related actions cluster. | Equal spacing everywhere — groups become invisible. |
+| **Similarity** | Alike elements group | All primary buttons share one style. Links share one treatment. Icons of the same type look the same. | Inconsistent button styles that force users to re-learn meaning. |
+| **Common Region** | Elements inside a boundary group | Cards, panels, table rows with background, fieldsets. | Overusing borders when proximity alone would suffice. |
+| **Connectedness** | Linked elements group | Progress steppers with connecting lines. Related data points joined. | Missing visual links in multi-step flows. |
+| **Continuation** | The eye follows continuous paths | Aligned columns, carousels, timelines. Alignment creates invisible lines. | Broken alignment that interrupts reading flow. |
+| **Closure** | The mind completes incomplete shapes | Minimal icons, loading spinners, implied shapes. | Ambiguous functional icons that require guessing. |
+| **Figure-Ground** | One region becomes figure, the rest ground | Modals over dimmed scrims. Clear content vs background contrast. | Low contrast that makes controls hard to distinguish. |
+| **Common Fate** | Elements that move together group | Dragged selections, list animations, coordinated transitions. | Disjointed motion that confuses relationships. |
+
+### When Principles Conflict
+
+Approximate strength order in interfaces (stronger principles override weaker ones):
+
+1. **Connection and enclosure** (shared card, joining line, border)
+2. **Proximity** (spacing)
+3. **Similarity** (shared color, shape, weight)
+
+A clear boundary can group elements even when they are spaced apart. Proximity can override similarity of color. Use this deliberately: place a recommended plan in its own card (common region) while keeping other plans in similar columns.
+
+### Practical Spacing Hierarchy
+
+Use consistent spacing tokens so proximity is predictable:
+
+- **Tight** (4–8 px): Icon + label, related inline elements
+- **Medium** (12–16 px): Elements inside a group (form fields within a section)
+- **Loose** (24–32 px+): Between groups or sections
+
+The gap between groups should be at least twice the gap inside a group.
+
+### Application Checklist
+
+- [ ] Labels are closer to their own fields than to neighboring fields
+- [ ] Related actions share visual treatment (similarity)
+- [ ] Cards or containers are used only when proximity alone is insufficient
+- [ ] Alignment creates clear visual paths (continuation)
+- [ ] Foreground controls have clear figure-ground separation
+- [ ] Multi-step flows show connectedness
+- [ ] Spacing scale is consistent and hierarchical
 
 ## Accessibility Essentials (WCAG-aligned)
 
