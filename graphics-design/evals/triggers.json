@@ -1,0 +1,13 @@
+{
+  "skill": "graphics-design",
+  "test_cases": [
+    {"input": "Design a logo for my startup", "should_trigger": true},
+    {"input": "Create a color palette for a wellness brand", "should_trigger": true},
+    {"input": "Generate an SVG icon of a coffee cup", "should_trigger": true},
+    {"input": "Critique this design for better visual hierarchy", "should_trigger": true},
+    {"input": "Write a Midjourney prompt for a product photo", "should_trigger": true},
+    {"input": "What is the weather today?", "should_trigger": false},
+    {"input": "Write a Python function to sort a list", "should_trigger": false},
+    {"input": "Explain quantum computing", "should_trigger": false}
+  ]
+}

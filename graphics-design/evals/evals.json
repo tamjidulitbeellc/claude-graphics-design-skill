@@ -1,0 +1,45 @@
+{
+  "skill": "graphics-design",
+  "test_cases": [
+    {
+      "name": "logo_design",
+      "input": "Design a minimalist logo for a sustainable coffee brand called GreenLeaf",
+      "assertions": [
+        "Generates clean SVG logo",
+        "Applies design principles (simplicity, scalability)",
+        "Provides color and rationale",
+        "Offers variations or monochrome version"
+      ]
+    },
+    {
+      "name": "color_palette",
+      "input": "Create a professional color palette for a fintech app based on deep blue #1E40AF",
+      "assertions": [
+        "Generates harmonious colors",
+        "Includes neutrals and usage notes",
+        "Mentions contrast/accessibility",
+        "References color theory"
+      ]
+    },
+    {
+      "name": "design_critique",
+      "input": "Critique this landing page layout and suggest improvements for hierarchy and accessibility",
+      "assertions": [
+        "References specific design principles",
+        "Provides actionable feedback",
+        "Addresses contrast and hierarchy",
+        "Suggests concrete alternatives"
+      ]
+    },
+    {
+      "name": "image_prompt",
+      "input": "Write a Midjourney prompt for a modern app icon of a mountain and sun",
+      "assertions": [
+        "Follows structured prompt format",
+        "Specifies style, composition, lighting",
+        "Provides variations",
+        "Avoids vague language"
+      ]
+    }
+  ]
+}
