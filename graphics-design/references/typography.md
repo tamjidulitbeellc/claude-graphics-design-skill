@@ -1,6 +1,6 @@
 # Typography Guidelines & Advanced Techniques
 
-Professional typography for interfaces, brands, and editorial work. Covers fundamentals through modern systems (fluid type, variable fonts, optical sizing, hierarchy).
+Professional typography for interfaces, brands, and editorial work. Covers fundamentals through modern systems (fluid type, variable fonts, optical sizing, hierarchy, responsive techniques).
 
 ## Font Selection & Pairing
 
@@ -47,13 +47,26 @@ Example (base 16 px, Major Third 1.25):
 
 Define as design tokens or CSS custom properties. Round to whole numbers or multiples of 4 where practical.
 
-## Fluid Typography
+## Responsive Typography Techniques
 
-Scale type smoothly between viewports instead of jumping at breakpoints. Use CSS `clamp()`.
+Responsive typography adapts size, weight, spacing, and hierarchy to available space while preserving readability and accessibility.
+
+### Fluid Typography with `clamp()`
+
+Scale type smoothly between a minimum and maximum instead of jumping at breakpoints.
+
+**Syntax**: `clamp(min, preferred, max)`
+
+**Critical rules for accessibility**:
+- Always mix `rem` + `vw` (or `cqi`) in the preferred value. Never use pure `vw` alone (ignores user font-size settings and zoom).
+- Set min and max in `rem`.
+- Keep the range modest for body text (e.g. 16→18 px). Headings can scale more aggressively.
+- Maximum should not exceed ~2.5× the minimum for most text.
+
+**Example fluid scale** (approx. 360 px → 1440 px):
 
 ```css
 :root {
-  /* Viewport range roughly 360px → 1440px */
   --font-body:  clamp(1rem, 0.95rem + 0.25vw, 1.125rem);     /* 16→18 px */
   --font-h3:    clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem);       /* 20→24 px */
   --font-h2:    clamp(1.75rem, 1.4rem + 1.5vw, 2.5rem);       /* 28→40 px */
@@ -62,7 +75,64 @@ Scale type smoothly between viewports instead of jumping at breakpoints. Use CSS
 }
 ```
 
-Combine with modular thinking: the preferred value grows with viewport while min/max protect readability and prevent extremes.
+**How to calculate the preferred value** (simplified):
+1. Decide min size (at narrow viewport) and max size (at wide viewport).
+2. Preferred slope ≈ (max − min) / (max-viewport − min-viewport).
+3. Add a rem base so the formula respects user settings: `preferred = rem-base + slope * vw`.
+4. Verify the ends match your targets.
+
+### Container Query Units (Component-Level Fluid Type)
+
+Use `cqi` (container query inline size) when type should respond to its parent container rather than the full viewport (cards, sidebars, reusable components).
+
+```css
+.card-wrapper {
+  container-type: inline-size;
+}
+
+.card-title {
+  font-size: clamp(1rem, 2.5cqi + 0.5rem, 1.75rem);
+}
+
+.card-body {
+  font-size: clamp(0.875rem, 1.2cqi + 0.5rem, 1rem);
+}
+```
+
+This keeps typography proportional inside variable-width layouts.
+
+### Adaptive Hierarchy Across Viewports
+
+Size differentials shrink on small screens. Compensate with other signals:
+
+- Increase heading weight relative to body on mobile (e.g. body 400 → headings 700).
+- Add generous vertical space above headings as a separator.
+- Slightly open tracking on very small text; tighten on large display type.
+- Prefer fluid scales so relationships stay proportional.
+- Limit to 3–4 distinct text levels per view.
+
+### When to Use What
+
+| Technique              | Best for                          | Notes |
+|------------------------|-----------------------------------|-------|
+| Fluid `clamp()` + `vw` | Page-level headings & body        | Primary modern approach |
+| Container units (`cqi`)| Reusable components in variable layouts | Cards, sidebars, design system components |
+| Media queries          | Major layout shifts or weight/style changes | Combine with fluid type |
+| Variable fonts         | Continuous weight/optical size adjustments | Pair with fluid sizing |
+
+### Responsive Spacing & Measure
+
+- Keep body measure at 45–75 characters (`max-width: 65ch` or similar).
+- Scale vertical rhythm (margins, padding) with the same fluid approach when possible.
+- On mobile, reduce large display sizes more aggressively than body.
+
+### Testing Checklist
+
+- Mobile (320–375 px), tablet, desktop, and ultra-wide.
+- 200% browser zoom.
+- User font-size settings (do not break).
+- Long words / internationalization (overflow-wrap, hyphens).
+- Hierarchy still clear when size contrast is reduced.
 
 ## Variable Fonts & Optical Sizing
 
@@ -159,6 +229,7 @@ Hierarchy is created through **contrast** across multiple dimensions. Do not rel
 - Line height ≥ 1.5 for body in most cases (WCAG 1.4.12).
 - Avoid justified text.
 - Respect user font preferences and system settings where appropriate.
+- Never use pure `vw` for font-size.
 
 ## Type System Best Practices
 

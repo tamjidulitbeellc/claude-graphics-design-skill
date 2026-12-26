@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-12-27
+- Expanded responsive typography techniques in `references/typography.md`: detailed fluid `clamp()` formulas and accessibility rules, container query units (`cqi`) for component-level type, adaptive hierarchy strategies, when to use different techniques, and testing checklist
 - Expanded typography hierarchy section in `references/typography.md` with primary signals (size, weight, color, spacing, style, position), typical roles table, responsive techniques for maintaining hierarchy on small screens, practical workflow, and common mistakes
 - Expanded `references/typography.md` with advanced techniques: modular scales, fluid typography with `clamp()`, variable fonts (wght/wdth/opsz), optical sizing, detailed kerning/tracking/leading guidance, and hierarchy systems
 - Expanded `references/ui-ux-design.md` with Nielsen's 10 heuristics, key UX laws (Fitts, Hick, Miller, Jakob, Doherty), Gestalt principles, accessibility essentials (POUR/WCAG), and practical workflow
