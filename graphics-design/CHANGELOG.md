@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-12-27
+- Added deep analysis of Proximity and Similarity principles in `references/ui-ux-design.md`: definitions, practical applications, common failures, interaction table, and combined examples
 - Expanded Gestalt principles in UI section in `references/ui-ux-design.md` with practical interface examples, conflict resolution order (enclosure > proximity > similarity), spacing hierarchy guidance, and application checklist
 - Expanded `references/design-principles.md` with advanced principles: visual weight factors, balance types (symmetrical, asymmetrical, radial, mosaic), emphasis vs hierarchy, Gestalt principles, optical alignment, proportion systems, and unity/variety
 - Replaced repository cover image with a new minimal design featuring the Claude spark logo and "by Tamjidul Azam" credit

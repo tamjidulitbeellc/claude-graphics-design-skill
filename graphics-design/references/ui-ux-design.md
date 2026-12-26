@@ -84,6 +84,68 @@ The gap between groups should be at least twice the gap inside a group.
 - [ ] Multi-step flows show connectedness
 - [ ] Spacing scale is consistent and hierarchical
 
+## Deep Analysis: Proximity and Similarity
+
+These two principles are the workhorses of interface grouping. They often work together but operate differently and have different strengths.
+
+### Proximity
+
+**Definition**: Elements that are close together are perceived as related. Elements that are far apart are perceived as separate.
+
+**Why it is powerful**: Spacing is free and requires no extra visual elements. It is the strongest everyday grouping tool in most interfaces.
+
+**How it works in practice**:
+- A form label belongs to its field when the gap between them is visibly smaller than the gap to the next field.
+- Related actions (e.g., Save / Cancel) should sit closer to each other than to unrelated controls.
+- Content sections are defined by larger gaps between them than within them.
+
+**Key ratio**: The gap between groups should be at least **2×** the gap inside a group. Equal spacing everywhere makes groups invisible.
+
+**Common failures**:
+- Equal vertical spacing in forms (labels float between fields).
+- Related actions placed far from the content they affect.
+- Information or controls placed so far away that task-focused users overlook them.
+
+**When proximity is not enough**: Dense interfaces or complex relationships may need common region (cards, borders) to reinforce grouping.
+
+### Similarity
+
+**Definition**: Elements that share visual characteristics (color, shape, size, weight, style) are perceived as related, even when they are not close together.
+
+**Why it is powerful**: Similarity can unite elements across distance. It is resilient — users still perceive relatedness even when proximity or common region is weak.
+
+**How it works in practice**:
+- All primary buttons share one style so users recognize the action pattern.
+- All links share one treatment (color, underline) so they are identifiable wherever they appear.
+- Icons of the same type use consistent visual language.
+- Status indicators (success, warning, error) use consistent color and shape.
+
+**Key constraint**: Similarity implies relationship. Do not make unrelated elements look the same, and do not let destructive actions borrow the style of ordinary ones.
+
+**Common failures**:
+- Inconsistent button styles that force users to re-learn meaning on every screen.
+- Links styled like body text (or body text styled like links).
+- Overusing uniform styles so nothing stands out (no hierarchy).
+- Making a destructive action look like a primary button.
+
+### How They Interact
+
+| Situation | Which principle dominates | Design implication |
+|-----------|---------------------------|--------------------|
+| Elements close + same style | Both reinforce | Strongest grouping. Use for related controls. |
+| Elements close + different style | Proximity usually wins | Spacing can override color/shape differences. |
+| Elements far + same style | Similarity can still group | Useful for distributed actions (all links, all primary buttons). |
+| Elements far + different style | Neither groups | Clear separation. Use for unrelated content. |
+
+**Practical rule**: Use proximity for local grouping (forms, sections, related actions). Use similarity for system-wide patterns (button styles, link treatments, icon language). When they conflict, proximity usually overrides similarity of color or shape, but a strong common region can override both.
+
+### Combined Application Examples
+
+- **Form**: Tight proximity between label and field + consistent field styling (similarity) + larger gap between form sections (proximity separation).
+- **Button set**: Related actions sit close (proximity) and share style (similarity). The primary action breaks similarity with higher contrast to create emphasis.
+- **Navigation**: Menu items sit close (proximity) and share style (similarity). The current item breaks similarity to show state.
+- **Card grid**: Cards use common region. Inside each card, proximity groups title + meta. Across cards, similarity of layout helps scanning.
+
 ## Accessibility Essentials (WCAG-aligned)
 
 Design to the POUR principles (Perceivable, Operable, Understandable, Robust):
