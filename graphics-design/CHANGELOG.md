@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-12-27
+- Expanded `references/design-principles.md` with advanced principles: visual weight factors, balance types (symmetrical, asymmetrical, radial, mosaic), emphasis vs hierarchy, Gestalt principles, optical alignment, proportion systems, and unity/variety
 - Replaced repository cover image with a new minimal design featuring the Claude spark logo and "by Tamjidul Azam" credit
 - Moved platforms research credit list to the front of the README so it is visible on the repository homepage
 - Expanded responsive typography techniques in `references/typography.md`: detailed fluid `clamp()` formulas and accessibility rules, container query units (`cqi`) for component-level type, adaptive hierarchy strategies, when to use different techniques, and testing checklist
