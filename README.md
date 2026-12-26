@@ -1,5 +1,7 @@
 # Claude Graphics Design Skill
 
+![Repository Cover](cover.jpg)
+
 A complete, production-ready custom skill for Claude (or compatible agents) that provides expert graphics design guidance.
 
 ## Features
@@ -12,6 +14,7 @@ A complete, production-ready custom skill for Claude (or compatible agents) that
 - Image generation prompt frameworks
 - Python script for generating harmonious color palettes
 - Evaluation cases and trigger phrases
+- Specialized references for UI/UX, brand identity, motion, web trends, illustration, design systems, and more
 
 ## Structure
 
@@ -28,7 +31,16 @@ graphics-design/
 │   ├── typography.md
 │   ├── svg-creation.md
 │   ├── accessibility.md
-│   └── image-prompts.md
+│   ├── image-prompts.md
+│   ├── ui-ux-design.md
+│   ├── brand-identity.md
+│   ├── motion-design.md
+│   ├── web-design-trends.md
+│   ├── illustration-styles.md
+│   ├── design-systems.md
+│   ├── portfolio-case-studies.md
+│   ├── ai-design-workflows.md
+│   └── platforms-researched.md
 └── scripts/
     └── generate_palette.py
 ```
