@@ -1,6 +1,6 @@
 # Typography Guidelines & Advanced Techniques
 
-Professional typography for interfaces, brands, and editorial work. Covers fundamentals through modern systems (fluid type, variable fonts, optical sizing).
+Professional typography for interfaces, brands, and editorial work. Covers fundamentals through modern systems (fluid type, variable fonts, optical sizing, hierarchy).
 
 ## Font Selection & Pairing
 
@@ -45,7 +45,7 @@ Example (base 16 px, Major Third 1.25):
 - 39 px
 - 49 px (display)
 
-Define as design tokens or CSS custom properties.
+Define as design tokens or CSS custom properties. Round to whole numbers or multiples of 4 where practical.
 
 ## Fluid Typography
 
@@ -98,17 +98,58 @@ Guidelines:
 - Open tracking slightly for all-caps and very small text.
 - Negative tracking on large sans-serif headlines can improve density.
 
-## Hierarchy Techniques
+## Typography Hierarchy
 
-Combine multiple signals (not size alone):
-- Size (modular / fluid scale)
-- Weight (variable or discrete)
-- Color / contrast
-- Spacing (tighter leading and tracking on display)
-- Style (serif vs sans, optical size)
-- Position and isolation (whitespace)
+Hierarchy is the system that guides the reader’s eye: what to see first, second, and third. Without clear hierarchy, every element competes equally and nothing is read with the right weight.
 
-On small screens, increase relative weight or contrast when size differentials shrink.
+Hierarchy is created through **contrast** across multiple dimensions. Do not rely on size alone.
+
+### Primary Hierarchy Signals
+
+| Signal | How it works | Practical use |
+|--------|--------------|---------------|
+| **Size** | Larger = more important | Use a modular scale. Aim for clear steps (≥ 1.2–1.25 ratio between adjacent levels). One primary (display/H1) per view. |
+| **Weight** | Heavier strokes draw the eye | Body Regular (400); headings Semibold–Bold (600–700). Variable fonts allow fine-tuning (e.g. 520, 640). |
+| **Color / Contrast** | Higher contrast ranks higher | Darkest for primary text; medium for secondary; lightest for captions/metadata. Never rely on color alone. |
+| **Spacing** | Isolation and proximity create groups | More space around an element increases its prominence. Generous margin-top on headings. Tighter leading on display. |
+| **Style** | Different family, italic, all-caps, optical size | Serif display + sans body, or weight/width variation within one superfamily. |
+| **Position** | Placement in the visual flow | Top, left (in LTR), or isolated elements are seen first. |
+
+### Typical Roles & Starting Points
+
+| Role | Typical size (desktop) | Weight | Leading | Notes |
+|------|------------------------|--------|---------|-------|
+| Display / Hero | 48–88 px+ | Bold / Black | 1.05–1.15 | One per view; strong personality |
+| H1 | 32–60 px | Bold | 1.1–1.2 | Page title |
+| H2 | 24–40 px | Semibold / Bold | 1.15–1.25 | Section heading |
+| H3 | 20–28 px | Medium / Semibold | 1.2–1.3 | Subsection |
+| Body | 16–18 px | Regular | 1.5–1.6 | Sustained reading |
+| Caption / Small | 12–14 px | Regular / Medium | 1.3–1.4 | Metadata, labels |
+
+### Maintaining Hierarchy Across Viewports
+
+- Size differentials shrink on small screens. Compensate with **weight**, **spacing**, and **contrast**.
+- Increase heading weight relative to body on mobile (e.g. body 400 → headings 700).
+- Use generous vertical space above headings as a separator when size contrast is reduced.
+- Prefer fluid scales (`clamp()`) so relationships stay proportional.
+- Limit distinct text levels to 3–4 per view for clarity.
+
+### Practical Workflow
+
+1. Establish hierarchy in grayscale first (size + weight + spacing).
+2. Apply a modular or fluid scale.
+3. Assign semantic roles (Display, H1–H3, Body, Caption, Label).
+4. Add color only after structure is clear.
+5. Test at mobile, desktop, and with 200% zoom.
+6. Document as design tokens so the system stays consistent.
+
+### Common Mistakes
+
+- Too many size steps that are too close together (looks accidental).
+- Relying only on color for hierarchy.
+- Insufficient space around headings.
+- Same weight and size for heading and body on mobile.
+- Overusing bold or all-caps (dilutes emphasis).
 
 ## Accessibility & Readability
 
