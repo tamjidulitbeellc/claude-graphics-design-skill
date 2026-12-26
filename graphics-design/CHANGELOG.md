@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-12-27
+- Expanded `references/typography.md` with advanced techniques: modular scales, fluid typography with `clamp()`, variable fonts (wght/wdth/opsz), optical sizing, detailed kerning/tracking/leading guidance, and hierarchy systems
 - Expanded `references/ui-ux-design.md` with Nielsen's 10 heuristics, key UX laws (Fitts, Hick, Miller, Jakob, Doherty), Gestalt principles, accessibility essentials (POUR/WCAG), and practical workflow
 - Added `references/platforms-researched.md` documenting the full list of platforms (Behance, Dribbble, ArtStation, Awwwards, Mobbin, etc.) that were researched and how they informed the expanded skill set
 - Expanded skill with specialized references researched from top platforms
