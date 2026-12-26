@@ -1,6 +1,9 @@
 # Changelog
 
 ## 2026-12-27
+- Expanded skill with specialized references researched from top platforms (Behance, Dribbble, ArtStation, Awwwards, Mobbin, etc.)
+- Added: UI/UX design, brand identity systems, motion design, web design trends, illustration styles, design systems, portfolio case studies, AI-assisted workflows
+- Updated SKILL.md description and resource list to cover the broader set of modern design practices
 - Initial complete skill creation
 - Added core design principles, color theory, typography, SVG, accessibility, and image prompt references
 - Added generate_palette.py script for harmonious color schemes
