@@ -7,7 +7,7 @@ lifecycle: active
 
 # Graphics Design — Principles-Driven Visual Creation
 
-Apply professional graphic design principles to generate high-quality visual assets, recommendations, and critiques. Always prioritize clarity, accessibility, hierarchy, and brand consistency. Informed by practices from top platforms including Behance, Dribbble, ArtStation, Awwwards, Mobbin, and others.
+Apply professional graphic design principles to generate high-quality visual assets, recommendations, and critiques. Always prioritize clarity, accessibility, hierarchy, and brand consistency. Informed by practices from top platforms including Behance, Dribbble, ArtStation, Awwwards, Mobbin, and others (see `references/platforms-researched.md`).
 
 ## When to Use This Skill
 
@@ -87,6 +87,9 @@ Do NOT trigger for pure photography editing, 3D modeling software tutorials, or 
 - `references/design-systems.md` — Tokens, components, scalable systems
 - `references/portfolio-case-studies.md` — How top contributors present work
 - `references/ai-design-workflows.md` — Human + AI hybrid approaches
+
+### Research Provenance
+- `references/platforms-researched.md` — Full list of platforms researched and how they informed the skill
 
 ### Script
 - `scripts/generate_palette.py` — Generate harmonious color schemes from a base hex

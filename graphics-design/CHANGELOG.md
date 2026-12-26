@@ -1,7 +1,8 @@
 # Changelog
 
 ## 2026-12-27
-- Expanded skill with specialized references researched from top platforms (Behance, Dribbble, ArtStation, Awwwards, Mobbin, etc.)
+- Added `references/platforms-researched.md` documenting the full list of platforms (Behance, Dribbble, ArtStation, Awwwards, Mobbin, etc.) that were researched and how they informed the expanded skill set
+- Expanded skill with specialized references researched from top platforms
 - Added: UI/UX design, brand identity systems, motion design, web design trends, illustration styles, design systems, portfolio case studies, AI-assisted workflows
 - Updated SKILL.md description and resource list to cover the broader set of modern design practices
 - Initial complete skill creation
