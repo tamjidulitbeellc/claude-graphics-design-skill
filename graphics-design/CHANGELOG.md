@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-12-27
+- Moved platforms research credit list to the front of the README so it is visible on the repository homepage
 - Expanded responsive typography techniques in `references/typography.md`: detailed fluid `clamp()` formulas and accessibility rules, container query units (`cqi`) for component-level type, adaptive hierarchy strategies, when to use different techniques, and testing checklist
 - Expanded typography hierarchy section in `references/typography.md` with primary signals (size, weight, color, spacing, style, position), typical roles table, responsive techniques for maintaining hierarchy on small screens, practical workflow, and common mistakes
 - Expanded `references/typography.md` with advanced techniques: modular scales, fluid typography with `clamp()`, variable fonts (wght/wdth/opsz), optical sizing, detailed kerning/tracking/leading guidance, and hierarchy systems
